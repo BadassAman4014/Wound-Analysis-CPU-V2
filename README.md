@@ -1,5 +1,7 @@
 # Wound Analysis LE
 
+[![Live Demo on Hugging Face Spaces](https://img.shields.io/badge/Live%20Demo-HuggingFace-blue?logo=huggingface)](https://huggingface.co/spaces/aman4014/Wound-Analysis-V2)
+
 ## 🩹 Project Overview
 Wound Analysis LE is an advanced medical imaging tool for automated wound assessment using deep learning. It provides:
 - **Wound classification** (type identification)
@@ -40,7 +42,7 @@ The system is built for research and educational purposes, integrating state-of-
 ## 🛠️ Installation & Requirements
 1. **Clone the repository**
    ```bash
-   git clone <repo-url>
+   git clone <https://github.com/BadassAman4014/Wound-Analysis-CPU-V2.git>
    cd Wound-Analysis-LE
    ```
 2. **Install dependencies**
