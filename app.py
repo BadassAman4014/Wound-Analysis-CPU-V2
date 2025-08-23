@@ -1212,6 +1212,8 @@ def create_enhanced_3d_visualization(image, depth_map, max_points=10000):
     # Get corresponding image colors
     image_colors = image[::step, ::step, :]
     colors_flat = image_colors.reshape(-1, 3)
+    # Convert colors to Plotly-compatible rgb strings
+    colors_rgb = [f'rgb({r},{g},{b})' for r, g, b in colors_flat]
 
     # Create 3D scatter plot with proper camera projection
     fig = go.Figure(data=[go.Scatter3d(
@@ -1221,7 +1223,7 @@ def create_enhanced_3d_visualization(image, depth_map, max_points=10000):
         mode='markers',
         marker=dict(
             size=1.5,
-            color=colors_flat,
+            color=colors_rgb,
             opacity=0.9
         ),
         hovertemplate='<b>3D Position:</b> (%{x:.3f}, %{y:.3f}, %{z:.3f})<br>' +
